@@ -6,11 +6,15 @@ In brief, an OSC message has 2 parts : the `address` and the `arguments`.
 Example : `/millumin/layer/opacity/0` `75` to set the opacity to 75%
 
 ***
-[Managing layer properties](#managing-layer-properties)
+* [Managing layer properties](#managing-layer-properties)  
+* [Managing media](#managing-media)  
+* [Mapping](#mapping)  
+* [Boards & Compositions](#boards-and-compositions)  
+* [Actions](#actions)  
+* [Summary](#summary)  
 
 
-
-## Managing layer properties
+## <a id="managing-layer-properties"></a>Managing layer properties
 
 Every OSC messages concerning the layers must suffix the index of the target layer :
 * 0 to target the selected layer  
@@ -70,7 +74,7 @@ If the layer has effects, you can control the parameters :
 
 
 
-## Managing media
+## <a id="managing-media"></a>Managing media
 You can assign a media to a layer with the OSC address /millumin/layer/media
 Please note that the address always ends with the index of the target layer.
 Examples :
@@ -110,7 +114,13 @@ If the media is a Quartz patch, you can control the parameters :
 /millumin/layer/media/quartz/param7 120
 
 
-Mapping
+
+
+
+
+
+
+## <a id="mapping"></a>Mapping
 To set one of the 4 map point, use the address /millumin/layer/mapPoint and a couple of float values
 Please note that the address always ends with the index of the target layer.
 Examples :
@@ -131,7 +141,14 @@ To move the 3rd map point of 1 pixel down :
      /millumin/layer/mapPointAddY/2/0 -1
 
 
-Boards & Compositions
+
+
+
+
+
+
+
+## <a id="boards-and-compositions"></a>Boards & Compositions
 When some specific events happen, Millumin send the following messages.
 
 When a column is launched (the last part is the index of the column) :
@@ -149,7 +166,10 @@ When a cue point is reached :
 
 
 
-## Actions
+
+
+
+## <a id="actions"></a>Actions
 
 You can launch or stop a specific column :
 * `/millumin/action/launchOrStopColumn` `4`
@@ -189,7 +209,7 @@ You can use the 'ping' message to receive several OSC messages, that describe th
 
 
 
-## Summary
+## <a id="summary"></a>Summary
 Do not forget to suffix every `/millumin/layer/...` message with the layer's index (or 0 for the selected layer).  
 Here is the list of OSC addresses available :
 * /millumin/layer/opacity
