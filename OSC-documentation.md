@@ -6,12 +6,23 @@ In brief, an OSC message has 2 parts : the `address` and the `arguments`.
 Example : `/millumin/layer/opacity/0` `75` to set the opacity to 75%
 
 ***
+
 * [Managing layer properties](#managing-layer-properties)  
 * [Managing media](#managing-media)  
 * [Mapping](#mapping)  
 * [Boards & Compositions](#boards-and-compositions)  
 * [Actions](#actions)  
-* [Summary](#summary)  
+* [Summary](#summary)
+
+
+
+
+
+
+
+
+
+
 
 
 ## <a id="managing-layer-properties"></a>Managing layer properties
@@ -56,8 +67,8 @@ Use the address `/millumin/layer/addX` or `/millumin/layer/addY` to make subtle 
 ***
 
 You can also select a layer :
-* To select the 1st layer   
-`/millumin/layer/select/1` `1`
+* To select the 3rd layer   
+`/millumin/layer/select/1` `3`
 * Deselect the 1st layer  
 `/millumin/layer/select/1` `0`
 
@@ -74,44 +85,50 @@ If the layer has effects, you can control the parameters :
 
 
 
+
+
+
 ## <a id="managing-media"></a>Managing media
-You can assign a media to a layer with the OSC address /millumin/layer/media
+You can assign a media to a layer with the address `/millumin/layer/media`  
 Please note that the address always ends with the index of the target layer.
 Examples :
+* To assign the 2nd media to the 3rd layer  
+`/millumin/layer/media/2/3` `1`
 
-To assign the 2nd media to the 3rd layer :
-     /millumin/layer/media/2/3 1
+* To stop stop the 3rd layer  
+`/millumin/layer/media/0/3` `1`
 
-To stop the 3rd layer :
-     /millumin/layer/media/0/3 1
+***
 
-
-You can control the time position with /millumin/layer/media/time  (float from 0 to 1)
-or the speed with /millumin/layer/media/speed  (float in percent)
+You can control the time position with `/millumin/layer/media/time` or the speed with `/millumin/layer/media/speed`    
 Examples :
+* To set at the middle, the time position of the selected layer's media  
+`/millumin/layer/media/time/0` `0.5`
 
-To set at the middle, the time position of the selected layer's media :
-     /millumin/layer/media/time/0 0.5
+* To set at 50%, the speed of the selected layer's media  
+`/millumin/layer/media/speed/0` `50`
 
-To set at 50%, the speed of the selected layer's media :
-     /millumin/layer/media/speed/0 50
+***
 
+When changing the layer's media, Millumin is sending a message to tell the media duration, example :
+* The current layer has a duration of 5 seconds  
+`/millumin/layer/currentMediaDuration/0` `5000`
 
-When changing the layer's media, Millumin is sending a message to tell the media duration : /millumin/layer/currentMediaDuration  (float in milliseconds)
-Example :
-
-The current layer has a duration of 5 seconds :
-     /millumin/layer/currentMediaDuration/0 5000
-
+***
 
 If the media is a text, you can go to previous or next line :
-/millumin/layer/media/text/prevLine 1
-/millumin/layer/media/text/nextLine 1
+* `/millumin/layer/media/text/prevLine` `1`
+* `/millumin/layer/media/text/nextLine` `1`
 
+***
 
 If the media is a Quartz patch, you can control the parameters :
-/millumin/layer/media/quartz/param1 0.5
-/millumin/layer/media/quartz/param7 120
+* `/millumin/layer/media/quartz/param1` `0.5`
+* `/millumin/layer/media/quartz/param7` `120`
+
+
+
+
 
 
 
