@@ -67,8 +67,8 @@ Use the address `/millumin/layer/addX` or `/millumin/layer/addY` to make subtle 
 ***
 
 You can also select a layer :
-* To select the 3rd layer   
-`/millumin/layer/select/1` `3`
+* To select the 1st layer   
+`/millumin/layer/select/1` `1`
 * Deselect the 1st layer  
 `/millumin/layer/select/1` `0`
 
