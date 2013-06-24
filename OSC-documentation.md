@@ -171,10 +171,10 @@ Use the address `/millumin/layer/mapPointAddX` or `/millumin/layer/mapPointAddY`
 When some specific events happen, Millumin send the following messages :
 
 * when a column is launched (the last part of the address is the index of the column)  
-`/millumin/board/columnLaunched/4` `1`
+`/millumin/board/columnLaunched/4`
 
 * When a column is stopped  
-`/millumin/board/columnStopped/3` `1`
+`/millumin/board/columnStopped/3`
 
 * When a cue point is reached  
 `/millumin/composition/cue` `"cue1"`
@@ -196,19 +196,19 @@ You can launch or stop a specific column :
 * `/millumin/action/launchOrStopColumnWithName` `"name"`
 
 You can launch the previous or next column :
-* `/millumin/action/launchPrevColumn` `1`
-* `/millumin/action/launchNextColumn` `1`
+* `/millumin/action/launchPrevColumn`
+* `/millumin/action/launchNextColumn`
 
 You can change the board :
 * `/millumin/action/selectBoard` `3`
 
 You can start/stop the composition :
-* `/millumin/action/composition/start` `1`
-* `/millumin/action/composition/stop` `1`
-* `/millumin/action/composition/startOrStop` `1`
+* `/millumin/action/composition/start`
+* `/millumin/action/composition/stop`
+* `/millumin/action/composition/startOrStop`
 
 You can stop all the media via :
-* `/millumin/action/stopAll` `1`
+* `/millumin/action/stopAll`
 
 You can exit or enter fullscreen via :
 * `/millumin/action/fullscreen` `0`
@@ -219,10 +219,10 @@ You can open or save a project via :
 * `/millumin/action/saveProject` `"/path/to/my/project.millu"`
 
 You can quit Millumin via :
-* `/millumin/action/quit` `1`
+* `/millumin/action/quit`
 
 You can use the 'ping' message to receive several OSC messages, that describe the state for all the layers :
-* `/millumin/ping` `1`
+* `/millumin/ping`
 
 
 
