@@ -268,4 +268,7 @@ Here is the list of OSC addresses available :
 * `/millumin/action/openProject`
 * `/millumin/action/saveProject`
 * `/millumin/action/quit`
-* `/millumin/ping`
+* `/millumin/ping`  
+  
+
+
