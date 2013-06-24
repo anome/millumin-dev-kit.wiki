@@ -117,8 +117,8 @@ When changing the layer's media, Millumin is sending a message to tell the media
 ***
 
 If the media is a text, you can go to previous or next line :
-* `/millumin/layer/media/text/prevLine` `1`
-* `/millumin/layer/media/text/nextLine` `1`
+* `/millumin/layer/media/text/prevLine`
+* `/millumin/layer/media/text/nextLine`
 
 ***
 
