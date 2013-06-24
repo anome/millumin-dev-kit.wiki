@@ -138,24 +138,26 @@ If the media is a Quartz patch, you can control the parameters :
 
 
 ## <a id="mapping"></a>Mapping
-To set one of the 4 map point, use the address /millumin/layer/mapPoint and a couple of float values
-Please note that the address always ends with the index of the target layer.
-Examples :
+To set one of the 4 map points, use the address `/millumin/layer/mapPoint` and a couple of float values.  
+Please note that the address always ends with the index of the target layer. Examples :
+* To set the position of the 1st map point in the 4th layer  
+`/millumin/layer/mapPoint/0/4` `-350 450`
 
-To set the position of the 1st map point in the 4th layer :
-     /millumin/layer/mapPoint/0/4 -350 450
+* To set the position of the 4th map point in the selected layer  
+`/millumin/layer/mapPoint/3/0` `-310 -220`
 
-To set the position of the 4th map point in the selected layer :
-     /millumin/layer/mapPoint/3/0 -310 -220
+***
+
+Use the address `/millumin/layer/mapPointAddX` or `/millumin/layer/mapPointAddY` to make subtle moves. Examples :
+* To move the 2nd map point of 1 pixel right  
+`/millumin/layer/mapPointAddX/1/0` `1`
+
+* To move the 3rd map point of 1 pixel down  
+`/millumin/layer/mapPointAddY/2/0` `-1`
 
 
-Use the address /millumin/layer/mapPointAddX or mapPointAddY to make subtle moves. Examples :
 
-To move the 2nd map point of 1 pixel right :
-     /millumin/layer/mapPointAddX/1/0 1
 
-To move the 3rd map point of 1 pixel down :
-     /millumin/layer/mapPointAddY/2/0 -1
 
 
 
@@ -166,17 +168,18 @@ To move the 3rd map point of 1 pixel down :
 
 
 ## <a id="boards-and-compositions"></a>Boards & Compositions
-When some specific events happen, Millumin send the following messages.
+When some specific events happen, Millumin send the following messages :
 
-When a column is launched (the last part is the index of the column) :
-     /millumin/board/columnLaunched/4 1
+* when a column is launched (the last part of the address is the index of the column)  
+`/millumin/board/columnLaunched/4` `1`
 
-When a column is stopped :
-     /millumin/board/columnStopped/3 1
+* When a column is stopped  
+`/millumin/board/columnStopped/3` `1`
+
+* When a cue point is reached  
+`/millumin/composition/cue` `"cue1"`
 
 
-When a cue point is reached :     
-     /millumin/composition/cue "cue1"
 
 
 
@@ -200,7 +203,7 @@ You can change the board :
 * `/millumin/action/selectBoard` `3`
 
 You can start/stop the composition :
-* `/millumin/action/composition/start` 1`
+* `/millumin/action/composition/start` `1`
 * `/millumin/action/composition/stop` `1`
 * `/millumin/action/composition/startOrStop` `1`
 
@@ -229,40 +232,40 @@ You can use the 'ping' message to receive several OSC messages, that describe th
 ## <a id="summary"></a>Summary
 Do not forget to suffix every `/millumin/layer/...` message with the layer's index (or 0 for the selected layer).  
 Here is the list of OSC addresses available :
-* /millumin/layer/opacity
-* /millumin/layer/xy
-* /millumin/layer/x
-* /millumin/layer/y
-* /millumin/layer/rotation
-* /millumin/layer/scale
-* /millumin/layer/addX
-* /millumin/layer/addY
-* /millumin/layer/select
-* /millumin/layer/effect1/param1
-* /millumin/layer/media
-* /millumin/layer/media/time
-* /millumin/layer/media/speed
-* /millumin/layer/media/text/prevLine
-* /millumin/layer/media/text/nextLine
-* /millumin/layer/media/quartz/param1
-* /millumin/layer/currentMediaDuration
-* /millumin/layer/mapPoint
-* /millumin/layer/mapPointAddX
-* /millumin/layer/mapPointAddY
-* /millumin/board/columnLaunched
-* /millumin/board/columnStopped
-* /millumin/composition/cue
-* /millumin/action/launchOrStopColumn
-* /millumin/action/launchOrStopColumnWithName
-* /millumin/action/launchPrevColumn
-* /millumin/action/launchNextColumn
-* /millumin/action/selectBoard
-* /millumin/action/composition/start
-* /millumin/action/composition/stop
-* /millumin/action/composition/startOrStop
-* /millumin/action/stopAll
-* /millumin/action/fullscreen
-* /millumin/action/openProject
-* /millumin/action/saveProject
-* /millumin/action/quit
-* /millumin/ping
+* `/millumin/layer/opacity`
+* `/millumin/layer/xy`
+* `/millumin/layer/x`
+* `/millumin/layer/y`
+* `/millumin/layer/rotation`
+* `/millumin/layer/scale`
+* `/millumin/layer/addX`
+* `/millumin/layer/addY`
+* `/millumin/layer/select`
+* `/millumin/layer/effect1/param1`
+* `/millumin/layer/media`
+* `/millumin/layer/media/time`
+* `/millumin/layer/media/speed`
+* `/millumin/layer/media/text/prevLine`
+* `/millumin/layer/media/text/nextLine`
+* `/millumin/layer/media/quartz/param1`
+* `/millumin/layer/currentMediaDuration`
+* `/millumin/layer/mapPoint`
+* `/millumin/layer/mapPointAddX`
+* `/millumin/layer/mapPointAddY`
+* `/millumin/board/columnLaunched`
+* `/millumin/board/columnStopped`
+* `/millumin/composition/cue`
+* `/millumin/action/launchOrStopColumn`
+* `/millumin/action/launchOrStopColumnWithName`
+* `/millumin/action/launchPrevColumn`
+* `/millumin/action/launchNextColumn`
+* `/millumin/action/selectBoard`
+* `/millumin/action/composition/start`
+* `/millumin/action/composition/stop`
+* `/millumin/action/composition/startOrStop`
+* `/millumin/action/stopAll`
+* `/millumin/action/fullscreen`
+* `/millumin/action/openProject`
+* `/millumin/action/saveProject`
+* `/millumin/action/quit`
+* `/millumin/ping`
