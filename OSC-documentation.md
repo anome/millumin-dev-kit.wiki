@@ -210,6 +210,9 @@ You can start/stop the composition :
 You can stop all the media via :
 * `/millumin/action/stopAll`
 
+You can fade to black via :
+* `/millumin/action/fadeToBlack`
+
 You can exit or enter fullscreen via :
 * `/millumin/action/fullscreen` `0`
 * `/millumin/action/fullscreen` `1`
@@ -264,6 +267,7 @@ Here is the list of OSC addresses available :
 * `/millumin/action/composition/stop`
 * `/millumin/action/composition/startOrStop`
 * `/millumin/action/stopAll`
+* `/millumin/action/fadeToBlack`
 * `/millumin/action/fullscreen`
 * `/millumin/action/openProject`
 * `/millumin/action/saveProject`
