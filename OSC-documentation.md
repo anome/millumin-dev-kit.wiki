@@ -71,7 +71,7 @@ You can also select a layer :
 `/millumin/layer/select/1` `1`
 * To deselect the 1st layer  
 `/millumin/layer/select/1` `0`
-* To select the layer named "background"
+* To select the layer named "background"  
 `/millumin/action/selectLayerWithName` `"background"`
 
 ***
