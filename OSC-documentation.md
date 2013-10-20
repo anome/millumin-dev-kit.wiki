@@ -223,6 +223,7 @@ You can exit or enter fullscreen via :
 
 You can open or save a project via :
 * `/millumin/action/openProject` `"/path/to/my/project.millu"`
+* `/millumin/action/saveProject`
 * `/millumin/action/saveProject` `"/path/to/my/project.millu"`
 
 You can quit Millumin via :
@@ -263,6 +264,8 @@ Here is the list of OSC addresses available :
 * `/millumin/board/columnStopped`
 * `/millumin/composition/cue`
 * `/millumin/action/launchOrStopColumn`
+* `/millumin/action/launchColumn`
+* `/millumin/action/stopColumn`
 * `/millumin/action/launchOrStopColumnWithName`
 * `/millumin/action/launchPrevColumn`
 * `/millumin/action/launchNextColumn`
