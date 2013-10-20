@@ -195,6 +195,8 @@ When some specific events happen, Millumin send the following messages :
 
 You can launch or stop a specific column :
 * `/millumin/action/launchOrStopColumn` `4`
+* `/millumin/action/launchColumn` `3`
+* `/millumin/action/stopColumn` `2`
 * `/millumin/action/launchOrStopColumnWithName` `"name"`
 
 You can launch the previous or next column :
