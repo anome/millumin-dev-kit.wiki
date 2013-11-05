@@ -40,7 +40,7 @@ Here are some examples :
 * To change the opacity of the 1st layer to 40%   
 `/millumin/layer/opacity/1` `40`  
 
-* To change the position of the 2nd layer   
+* To change the position of the 2nd layer (x=350, y=-200)   
 `/millumin/layer/xy/2` `-200 350`  
   
 * To change the X of the 2nd layer   
