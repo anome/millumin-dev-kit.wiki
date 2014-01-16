@@ -270,6 +270,7 @@ Here is the list of OSC addresses available :
 * `/millumin/action/launchPrevColumn`
 * `/millumin/action/launchNextColumn`
 * `/millumin/action/selectBoard`
+* `/millumin/action/selectLayerWithName`
 * `/millumin/action/composition/start`
 * `/millumin/action/composition/stop`
 * `/millumin/action/composition/startOrStop`
