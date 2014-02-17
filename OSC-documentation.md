@@ -119,14 +119,14 @@ When changing the layer's media, Millumin is sending a message to tell the media
 ***
 
 If the media is a text, you can go to previous or next line :
-* `/millumin/layer/media/text/prevLine`
-* `/millumin/layer/media/text/nextLine`
+* `/millumin/layer/media/text/prevLine/0`
+* `/millumin/layer/media/text/nextLine/0`
 
 ***
 
 If the media is a Quartz patch, you can control the parameters :
-* `/millumin/layer/media/quartz/param1` `0.5`
-* `/millumin/layer/media/quartz/param7` `120`
+* `/millumin/layer/media/quartz/param1/0` `0.5`
+* `/millumin/layer/media/quartz/param7/0` `120`
 
 
 
