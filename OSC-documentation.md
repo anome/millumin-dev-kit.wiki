@@ -102,10 +102,13 @@ Examples :
 
 ***
 
-You can control the time position with `/millumin/layer/media/time` or the speed with `/millumin/layer/media/speed`    
+You can control the time position with `/millumin/layer/media/time`, `/millumin/layer/media/timeInSeconds` or the speed with `/millumin/layer/media/speed`    
 Examples :
 * To set at the middle, the time position of the selected layer's media  
 `/millumin/layer/media/time/0` `0.5`
+
+* To set at 10 seconds, the time position of the selected layer's media  
+`/millumin/layer/media/timeInSeconds/0` `10`
 
 * To set at 50%, the speed of the selected layer's media  
 `/millumin/layer/media/speed/0` `50`
