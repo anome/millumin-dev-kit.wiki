@@ -79,6 +79,7 @@ You can also select a layer :
 If the layer has effects, you can control the parameters :
 * `/millumin/layer/effect1/param1/0` `0.5`
 * `/millumin/layer/effect3/param5/0` `120`
+* `/millumin/layer/effect4/enabled/0` `0`
 
 
 
