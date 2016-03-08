@@ -186,8 +186,8 @@ When a column is launched/stopped, Millumin sends :
 * `/millumin/board/columnStopped` `[index,"name"]` (last argument is absent if the column has no name)
 
 When a media is started/paused/stopped, Millumin sends :
-* `/millumin/layer:myLayer/mediaStarted` `[index,"name"(,duration)]` (last argument is absent is media has no duration)
-* `/millumin/index:99/mediaStarted` `[index,"name"(,duration)]` (last argument is absent is media has no duration)
+* `/millumin/layer:myLayer/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
+* `/millumin/index:99/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
 * `/millumin/layer:myLayer/mediaPaused` `[index,"name"]`
 * `/millumin/index:99/mediaPaused` `[index,"name"]`
 * `/millumin/layer:myLayer/mediaStopped` `[index,"name"]`
