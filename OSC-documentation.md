@@ -1,17 +1,22 @@
-OSC is a communication protocol that works over the network. It is easy-to-read and very versatile.  
-Millumin uses OSC messages to send or receive orders : for TouchOSC layouts, or to create an application that collaborates with Millumin.  
-Creating an OSC message is simple, please refer to the [Developer-Kit](http://forum.millumin.com/discussion/43/developer-kit#top) to get examples in many technologies.  
-
-In brief, an OSC message has 2 parts : the `address` and the `arguments`.  
-Example : `/millumin/layer/opacity/0` `75` to set the opacity to 75%
+**THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2**  
+(OSC documentation for Millumin V1 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29))
 
 ***
 
-* [Managing layer properties](#managing-layer-properties)  
-* [Managing media](#managing-media)  
-* [Mapping](#mapping)  
-* [Boards & Compositions](#boards-and-compositions)  
-* [Actions](#actions)  
+OSC is a communication protocol that works over the network. It is easy-to-read and very versatile.  
+Millumin uses OSC messages to receive orders : for TouchOSC layouts, or to create an application that collaborates with Millumin. It also sends messages (see [feedback](#feedback) section).
+Creating an OSC message is simple, please refer to the [Developer-Kit](http://github.com/anome/millumin-dev-kit) to get examples in many technologies.  
+
+In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.  
+Example : `/millumin/myLayerName/opacity`  `[0.75]` to set the opacity to 75% (of the layer named "myLayerName")
+
+***
+
+## Content
+* [Actions](#actions)
+* [Managing Elements](#managing-elements)
+* [Managing Media](#managing-media)
+* [Feedback](#feedback)
 * [Summary](#summary)
 
 
@@ -21,219 +26,50 @@ Example : `/millumin/layer/opacity/0` `75` to set the opacity to 75%
 
 
 
-
-
-
-
-## <a id="managing-layer-properties"></a>Managing layer properties
-
-Every OSC messages concerning the layers must suffix the index of the target layer :
-* 0 to target the selected layer  
-* 1, 2, 3, ... to target the 1st, 2nd, 3rd, ... layer
-
 ***
-
-Here are some examples :
-* To change the opacity of the selected layer to 75%  
-`/millumin/layer/opacity/0` `75`  
-
-* To change the opacity of the 1st layer to 40%   
-`/millumin/layer/opacity/1` `40`  
-
-* To change the position of the 2nd layer (x=350, y=-200)   
-`/millumin/layer/xy/2` `-200 350`  
-  
-* To change the X of the 2nd layer   
-`/millumin/layer/x/2` `150`  
-
-* To change the Y of the 2nd layer   
-`/millumin/layer/y/2` `150`  
-
-* To change the rotation of the 3rd layer to 90°   
-`/millumin/layer/rotation/3` `90`  
-
-* To change the scale of the 4th layer to 50%   
-`/millumin/layer/scale/4` `50`  
-   
-***
-
-Use the address `/millumin/layer/addX` or `/millumin/layer/addY` to make subtle moves. Examples :
-* To move the 2nd layer of 1 pixel right   
-`/millumin/layer/addX/2` `1`
-
-* To move the 3rd layer of 1 pixel down 
-`/millumin/layer/addY/3` `-1`
-
-***
-
-You can also select a layer :
-* To select the 1st layer   
-`/millumin/layer/select/1` `1`
-* To deselect the 1st layer  
-`/millumin/layer/select/1` `0`
-* To select the layer named "background"  
-`/millumin/action/selectLayerWithName` `"background"`
-
-***
-
-If the layer has effects, you can control the parameters :
-* `/millumin/layer/effect1/param1/0` `0.5`
-* `/millumin/layer/effect3/param5/0` `120`
-* `/millumin/layer/effect4/enabled/0` `0`
-
-
-
-
-
-
-
-
-
-
-
-## <a id="managing-media"></a>Managing media
-You can assign a media to a layer with the address `/millumin/layer/media`  
-Please note that the address always ends with the index of the target layer.
-Examples :
-* To assign the 2nd media to the 3rd layer  
-`/millumin/layer/media/2/3` `1`
-
-* To stop stop the 3rd layer  
-`/millumin/layer/media/0/3` `1`
-
-***
-
-You can control the time position with `/millumin/layer/media/time`, `/millumin/layer/media/timeInSeconds` or the speed with `/millumin/layer/media/speed`    
-Examples :
-* To set at the middle, the time position of the selected layer's media  
-`/millumin/layer/media/time/0` `0.5`
-
-* To set at 10 seconds, the time position of the selected layer's media  
-`/millumin/layer/media/timeInSeconds/0` `10`
-
-* To set at 50%, the speed of the selected layer's media  
-`/millumin/layer/media/speed/0` `50`
-
-***
-
-When changing the layer's media, Millumin is sending a message to tell the media duration, example :
-* The current layer has a duration of 5 seconds  
-`/millumin/layer/currentMediaDuration/0` `5000`
-
-***
-
-If the media is a text, you can go to previous or next line :
-* `/millumin/layer/media/text/prevLine/0`
-* `/millumin/layer/media/text/nextLine/0`
-
-***
-
-If the media is a Quartz patch, you can control the parameters :
-* `/millumin/layer/media/quartz/param1/0` `0.5`
-* `/millumin/layer/media/quartz/param7/0` `120`
-
-
-
-
-
-
-
-
-
-
-
-
-## <a id="mapping"></a>Mapping
-To set one of the 4 map points, use the address `/millumin/layer/mapPoint` and a couple of float values.  
-Please note that the address always ends with the index of the target layer. Examples :
-* To set the position of the 1st map point in the 4th layer  
-`/millumin/layer/mapPoint/0/4` `-350 450`
-
-* To set the position of the 4th map point in the selected layer  
-`/millumin/layer/mapPoint/3/0` `-310 -220`
-
-***
-
-Use the address `/millumin/layer/mapPointAddX` or `/millumin/layer/mapPointAddY` to make subtle moves. Examples :
-* To move the 2nd map point of 1 pixel right  
-`/millumin/layer/mapPointAddX/1/0` `1`
-
-* To move the 3rd map point of 1 pixel down  
-`/millumin/layer/mapPointAddY/2/0` `-1`
-
-
-
-
-
-
-
-
-
-
-
-
-
-## <a id="boards-and-compositions"></a>Boards & Compositions
-When some specific events happen, Millumin send the following messages :
-
-* when a column is launched (the last part of the address is the index of the column)  
-`/millumin/board/columnLaunched/4`
-
-* When a column is stopped  
-`/millumin/board/columnStopped/3`
-
-* When a cue point is reached  
-`/millumin/composition/cue` `"cue1"`
-
-
-
-
-
-
-
-
-
-
 
 ## <a id="actions"></a>Actions
 
 You can launch or stop a specific column :
-* `/millumin/action/launchOrStopColumn` `4`
-* `/millumin/action/launchColumn` `3`
-* `/millumin/action/stopColumn` `2`
-* `/millumin/action/launchOrStopColumnWithName` `"name"`
+* `/millumin/action/launchOrStopColumn` `[index or "name"]`
+* `/millumin/action/launchColumn` `[index or "name"]`
+* `/millumin/action/stopColumn`
 
-You can launch the previous or next column :
+For example :
+- `/millumin/action/launchColumn` `[11]` to launch the 11th column
+- `/millumin/action/launchColumn` `["myColumnName"]` to launch the column named "myColumnName"
+
+
+To launch the previous or next column :
 * `/millumin/action/launchPrevColumn`
 * `/millumin/action/launchNextColumn`
 
-You can change the board :
-* `/millumin/action/selectBoard` `3`
+To play/pause the timeline that you are editing :
+* `/millumin/action/playTimeline`
+* `/millumin/action/pauseTimeline`
+* `/millumin/action/playOrPauseTimeline`
+* `/millumin/action/goToTimelineSegment` `["name"]`
 
-You can start/stop the composition :
-* `/millumin/action/composition/start`
-* `/millumin/action/composition/stop`
-* `/millumin/action/composition/startOrStop`
+To select a board :
+* `/millumin/action/selectBoard` `[index or "name"]`
 
-You can stop all the media via :
-* `/millumin/action/stopAll`
+To select an element :
+* `/millumin/action/selectLayer` `[index or "name"]`
+* `/millumin/action/selectLight` `[index or "name"]`
 
-You can fade to black via :
-* `/millumin/action/fadeToBlack`
+To enter/exit fullscreen :
+* `/millumin/action/enterFullscreen`
+* `/millumin/action/exitFullscreen`
 
-You can exit or enter fullscreen via :
-* `/millumin/action/fullscreen` `0`
-* `/millumin/action/fullscreen` `1`
-
-You can open or save a project via :
-* `/millumin/action/openProject` `"/path/to/my/project.millu"`
+To open/save a project :
+* `/millumin/action/openProject` `["/path/to/my/project.millumin"]`
 * `/millumin/action/saveProject`
-* `/millumin/action/saveProject` `"/path/to/my/project.millu"`
+* `/millumin/action/saveProject` `["/path/to/my/project.millumin"]`
 
 You can quit Millumin via :
 * `/millumin/action/quit`
 
-You can use the 'ping' message to receive several OSC messages, that describe the state for all the layers :
+To send a 'ping', so Millumin returns multiple OSC messages, that describe the state for all the layers :
 * `/millumin/ping`
 
 
@@ -241,9 +77,159 @@ You can use the 'ping' message to receive several OSC messages, that describe th
 
 
 
+
+
+
+
+
+
+
+***
+## <a id="managing-elements"></a>Managing Elements
+
+To manage an element (layer, light, ...), your OSC address must identify it.
+You have different alternative, depending on how you manage your elements :
+* `/millumin/myElementName/...` to target the element named "myElementName"
+* `/millumin/layer:myLayerName/...` to target the layer named "myLayerName"
+* `/millumin/light:myLightName/...` to target the light named "myLightName"
+* `/millumin/index:99/...` to target the element at index 99 (see Preferences to display the indexes)
+* `/millumin/selectedLayer/...` to target the selected layer in the interface (in orange)
+* `/millumin/selectedLight/...` to target the selected light in the interface (in orange)
+
+_OSC messages are case insensitive ("selectedLayer" is the same as "selectedlayer")_
+
+***
+
+Here are the properties that can be used for layers :
+* `/millumin/selectedLayer/opacity` `[0.75]` to update opacity at 75%
+* `/millumin/selectedLayer/position/xy` `[12,21]` to move at [12,21] (short form is `/selectedLayer/xy`)
+* `/millumin/selectedLayer/position/x` `[12]` to move on X at 12px (short form is `/selectedLayer/x`)
+* `/millumin/selectedLayer/position/y` `[21]` to move on Y at 21px (short form is `/selectedLayer/y`)
+* `/millumin/selectedLayer/rotation` `[90]` to rotate at 90°
+* `/millumin/selectedLayer/scale` `[0.5]` to scale at 50%
+
+To move mapping corners :
+* `/millumin/selectedLayer/mapping/topLeft` `[12,21]` to move corner at [12,21]
+* `/millumin/selectedLayer/mapping/topLeft/x` `[12]` to move corner on X at 12px
+* `/millumin/selectedLayer/mapping/topLeft/y` `[21]` to move corner on Y at 21px
+* `/millumin/selectedLayer/mapping/topRight` `[12,21]` 
+* `/millumin/selectedLayer/mapping/bottomRight` `[12,21]` 
+* `/millumin/selectedLayer/mapping/bottomLeft` `[12,21]` 
+
+To change an effect parameter :
+* `/millumin/selectedLayer/effect1/red` `[0.1]` to change 'red' parameter of first effect
+* `/millumin/selectedLayer/effect3/blue` `[0.1]` to change 'blue' parameter of third effect
+
+To change the intensity of a light :
+* `/millumin/selectedLight/intensity` `[0.8]` to cupdate intensity at 80%
+
+To work relatively (add a number to a value), use the suffix `/+` : 
+* `/millumin/selectedLayer/position/x/+` `[10]` to make a subtle move on X by 10px
+
+To select a layer through a property-mecanism :
+* `/millumin/layer:myLayerName/selected` `[1]` to select layer named "myLayerName"
+* `/millumin/layer:myLayerName/selected` `[0]` to deselect layer named "myLayerName"
+
+
+
+
+
+
+
+
+***
+
+## <a id="managing-media"></a>Managing media
+
+Media can be targeted directly by their name, or by identifying the layer first :
+* `/millumin/Movie.mov/...` to target the media named "Movie.mov"
+* `/millumin/selectedLayer/media/...` to target current media of selected layer
+
+Here are the properties that can be used with movies :
+* `/millumin/selectedLayer/media/time` `[10]` to move playhead at 10 seconds
+* `/millumin/selectedLayer/media/normalizedTime` `[0.5]` to move playhead in the middle of the movie
+* `/millumin/selectedLayer/media/speed` `[0.5]` to change speed to 50%
+
+To update Quartz patch inputs :
+* `/millumin/selectedLayer/media/myQuartzInput` `[0.5]` to update Quartz input named "myQuartzInput" to 0.5
+
+To start/pause/stop a media :
+* `/millumin/selectedLayer/startMedia` to restart current media
+* `/millumin/selectedLayer/startMedia` `[7]` to start media at 7th column
+* `/millumin/selectedLayer/startMedia` `["Movie.mov"]` to start media named "Movie.mov"
+* `/millumin/selectedLayer/pauseMedia` to pause current media
+* `/millumin/selectedLayer/startOrPauseMedia` to start/pause current media
+* `/millumin/selectedLayer/stopMedia` to stop current media
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
+## <a id="feedback"></a>Feedback
+
+Millumin sends OSC messages, so third-party application can catch them.
+Be sure it is activated : open the Device manager (CMD+K), then select the "OSC" tab, and check that feedback is switched on in "Millumin API".
+
+When a column is launched/stopped, Millumin sends :
+* `/millumin/board/columnLaunched` `[index,"name"]` (last argument is absent if column has no name)
+* `/millumin/board/columnStopped` `[index,"name"]` (last argument is absent if the column has no name)
+
+When a media is started/paused/stopped, Millumin sends :
+* `/millumin/layer:myLayer/mediaStarted` `[index,"name"(,duration)]` (last argument is absent is media has no duration)
+* `/millumin/index:99/mediaStarted` `[index,"name"(,duration)]` (last argument is absent is media has no duration)
+* `/millumin/layer:myLayer/mediaPaused` `[index,"name"]`
+* `/millumin/index:99/mediaPaused` `[index,"name"]`
+* `/millumin/layer:myLayer/mediaStopped` `[index,"name"]`
+* `/millumin/index:99/mediaStopped` `[index,"name"]`
+
+Following properties are tracked : opacity, xy, rotation, scale, mapping/topLeft, mapping/topRight, mapping/bottomRight, mapping/bottomLeft, intensity
+So when a property is updated, Millumin sends :
+* `/millumin/layer:myLayerName/opacity` `[0.8]` to notify that opacity was updated to 80%
+* /millumin/index:99/... [value]
+* `/millumin/light:myLightName/intensity` `[0.5]` to notify that intensity was updated to 50%
+
+Specifically for media :
+* `/millumin/selectedLayer/media/time` `[value,duration]`
+* `/millumin/selectedLayer/media/normalizedTime `[value]`
+* `/millumin/selectedLayer/media/speed `[value]`
+
+When selection is selection is changed, Millumin sends :
+* `/millumin/layer:myLayerName/selected` to notify that layer named "myLayerName" was selected
+* `/millumin/light:myLightName/selected` to notify that light named "myLightName" was selected
+* `/millumin/index:99/selected` to notify that element at index 99 was selected
+
+***
+
+Via the suffix `/?`, you can ask Millumin to send you feeback about a specific property :
+* `/millumin/myElementName/opacity/?` to ask about opacity for the element named "myElementName"
+* `/layer:myLayerName/position/?` to ask about position for the layer named "myLayerName"
+* `/light:myLightName/intensity/?` to ask about rotation for the light named "myLightName"
+* `/index:99/scale/?` to ask about scale for the element at index 99
+* `/selectedLayer/mapping/topLeft/?` to ask about top-left corner for the selected layer
+* `/selectedLight/intensity/?` to ask about intensity for the selected light
+
+
+
+
+
+
+
+
+
+***
+
 ## <a id="summary"></a>Summary
-Do not forget to suffix every `/millumin/layer/...` message with the layer's index (or 0 for the selected layer).  
-Here is the list of OSC addresses available :
+
+Addresses :
 * `/millumin/layer/opacity`
 * `/millumin/layer/xy`
 * `/millumin/layer/x`
@@ -286,5 +272,33 @@ Here is the list of OSC addresses available :
 * `/millumin/action/quit`
 * `/millumin/ping`  
   
+***
 
+Suffixes :
+* `/+`
+* `/?`
 
+***
+
+Discontinued addresses ([available in Millumin V1](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29)) :
+* `/millumin/layer/...`
+* `/millumin/layer/addX`
+* `/millumin/layer/addY`
+* `/millumin/layer/mapPoint`
+* `/millumin/layer/mapPointAddX`
+* `/millumin/layer/mapPointAddY`
+* `/millumin/layer/media`
+* `/millumin/layer/media/text/prevLine`
+* `/millumin/layer/media/text/nextLine`
+* `/millumin/layer/media/quartz/param1`
+* `/millumin/layer/select`
+* `/millumin/layer/currentMediaDuration`
+* `/millumin/action/launchOrStopColumnWithName`
+* `/millumin/action/composition/start`
+* `/millumin/action/composition/stop`
+* `/millumin/action/composition/startOrStop`
+* `/millumin/action/fullscreen`
+* `/millumin/action/stopAll`
+* `/millumin/action/selectLayerWithName`
+* `/millumin/action/fadeToBlack`
+* `/millumin/composition/cue`
