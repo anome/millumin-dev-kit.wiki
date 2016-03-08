@@ -204,7 +204,7 @@ Specifically for media :
 * `/millumin/selectedLayer/media/normalizedTime `[value]`
 * `/millumin/selectedLayer/media/speed `[value]`
 
-When selection is selection is changed, Millumin sends :
+When selection is changed, Millumin sends :
 * `/millumin/layer:myLayerName/selected` to notify that layer named "myLayerName" was selected
 * `/millumin/light:myLightName/selected` to notify that light named "myLightName" was selected
 * `/millumin/index:99/selected` to notify that element at index 99 was selected
