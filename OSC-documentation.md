@@ -8,7 +8,8 @@ Millumin uses OSC messages to receive orders : for TouchOSC layouts, or to creat
 Creating an OSC message is simple, please refer to the [Developer-Kit](http://github.com/anome/millumin-dev-kit) to get examples in many technologies.  
 
 In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.  
-Example : `/millumin/test/opacity`  `[0.75]` to set the opacity to 75% (of the layer named "test")
+Example to set the opacity to 75%, of the layer named "test" :
+> `/millumin/test/opacity`  `[0.75]`
 
 ***
 
@@ -102,7 +103,7 @@ _OSC messages are case insensitive ("selectedLayer" is the same as "selectedlaye
 
 Here are the properties that can be used for layers :
 * `/millumin/selectedLayer/opacity` `[0.75]` to update opacity at 75%
-* `/millumin/selectedLayer/position/xy` `[12,21]` to move at [12,21] (short form is `/selectedLayer/xy`)
+* `/millumin/selectedLayer/position/xy` `[12,21]` to move at \[12,21\] (short form is `/selectedLayer/xy`)
 * `/millumin/selectedLayer/position/x` `[12]` to move on X at 12px (short form is `/selectedLayer/x`)
 * `/millumin/selectedLayer/position/y` `[21]` to move on Y at 21px (short form is `/selectedLayer/y`)
 * `/millumin/selectedLayer/rotation` `[90]` to rotate at 90°
@@ -230,47 +231,54 @@ Via the suffix `/?`, you can ask Millumin to send you feeback about a specific p
 ## <a id="summary"></a>Summary
 
 Addresses :
-* `/millumin/layer/opacity`
-* `/millumin/layer/xy`
-* `/millumin/layer/x`
-* `/millumin/layer/y`
-* `/millumin/layer/rotation`
-* `/millumin/layer/scale`
-* `/millumin/layer/addX`
-* `/millumin/layer/addY`
-* `/millumin/layer/select`
-* `/millumin/layer/effect1/param1`
-* `/millumin/layer/media`
-* `/millumin/layer/media/time`
-* `/millumin/layer/media/speed`
-* `/millumin/layer/media/text/prevLine`
-* `/millumin/layer/media/text/nextLine`
-* `/millumin/layer/media/quartz/param1`
-* `/millumin/layer/currentMediaDuration`
-* `/millumin/layer/mapPoint`
-* `/millumin/layer/mapPointAddX`
-* `/millumin/layer/mapPointAddY`
-* `/millumin/board/columnLaunched`
-* `/millumin/board/columnStopped`
-* `/millumin/composition/cue`
 * `/millumin/action/launchOrStopColumn`
 * `/millumin/action/launchColumn`
 * `/millumin/action/stopColumn`
-* `/millumin/action/launchOrStopColumnWithName`
 * `/millumin/action/launchPrevColumn`
 * `/millumin/action/launchNextColumn`
+* `/millumin/action/playTimeline`
+* `/millumin/action/pauseTimeline`
+* `/millumin/action/playOrPauseTimeline`
+* `/millumin/action/goToTimelineSegment`
 * `/millumin/action/selectBoard`
-* `/millumin/action/selectLayerWithName`
-* `/millumin/action/composition/start`
-* `/millumin/action/composition/stop`
-* `/millumin/action/composition/startOrStop`
-* `/millumin/action/stopAll`
-* `/millumin/action/fadeToBlack`
-* `/millumin/action/fullscreen`
+* `/millumin/action/selectLayer`
+* `/millumin/action/selectLight`
+* `/millumin/action/enterFullscreen`
+* `/millumin/action/exitFullscreen`
 * `/millumin/action/openProject`
 * `/millumin/action/saveProject`
 * `/millumin/action/quit`
-* `/millumin/ping`  
+* `/millumin/ping`
+
+* `/millumin/myElementName/opacity`
+* `/millumin/layer:myLayerName/position`
+* `/millumin/light:myLightName/intensity`
+* `/millumin/index:99/rotation`
+* `/millumin/selectedLayer/scale`
+* `/millumin/selectedLight/intensity`
+* `/millumin/selectedLayer/mapping/topLeft`
+* `/millumin/selectedLayer/mapping/topRight`
+* `/millumin/selectedLayer/mapping/bottomRight`
+* `/millumin/selectedLayer/mapping/bottomLeft`
+* `/millumin/selectedLayer/effect1/myParameterName`
+* `/millumin/layer:myLayerName/selected`
+
+* `/millumin/MyMedia.mov/time`
+* `/millumin/selectedLayer/media/time`
+* `/millumin/selectedLayer/media/normalizedTime`
+* `/millumin/selectedLayer/media/speed`
+* `/millumin/selectedLayer/media/myQuartzInput`
+* `/millumin/selectedLayer/startMedia`
+* `/millumin/selectedLayer/startMedia`
+* `/millumin/selectedLayer/pauseMedia`
+* `/millumin/selectedLayer/startOrPauseMedia`
+* `/millumin/selectedLayer/stopMedia`
+
+* `/millumin/board/columnLaunched`
+* `/millumin/board/columnStopped`
+* `/millumin/selectedLayer/mediaStarted`
+* `/millumin/selectedLayer/mediaPaused`
+* `/millumin/selectedLayer/mediaStopped`
   
 ***
 
