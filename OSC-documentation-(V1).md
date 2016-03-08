@@ -1,3 +1,8 @@
+**THIS DOCUMENTATION IS ONLY FOR MILLUMIN V1**  
+(OSC documentation for Millumin V2 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation))
+
+***
+
 OSC is a communication protocol that works over the network. It is easy-to-read and very versatile.  
 Millumin uses OSC messages to send or receive orders : for TouchOSC layouts, or to create an application that collaborates with Millumin.  
 Creating an OSC message is simple, please refer to the [Developer-Kit](http://forum.millumin.com/discussion/43/developer-kit#top) to get examples in many technologies.  
