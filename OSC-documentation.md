@@ -249,7 +249,6 @@ Addresses :
 * `/millumin/action/saveProject`
 * `/millumin/action/quit`
 * `/millumin/ping`
-  
 * `/millumin/myElementName/opacity`
 * `/millumin/layer:myLayerName/position`
 * `/millumin/light:myLightName/intensity`
@@ -262,7 +261,6 @@ Addresses :
 * `/millumin/selectedLayer/mapping/bottomLeft`
 * `/millumin/selectedLayer/effect1/myParameterName`
 * `/millumin/layer:myLayerName/selected`
-  
 * `/millumin/MyMedia.mov/time`
 * `/millumin/selectedLayer/media/time`
 * `/millumin/selectedLayer/media/normalizedTime`
@@ -273,7 +271,6 @@ Addresses :
 * `/millumin/selectedLayer/pauseMedia`
 * `/millumin/selectedLayer/startOrPauseMedia`
 * `/millumin/selectedLayer/stopMedia`
-  
 * `/millumin/board/columnLaunched`
 * `/millumin/board/columnStopped`
 * `/millumin/selectedLayer/mediaStarted`
