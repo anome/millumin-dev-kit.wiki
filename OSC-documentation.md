@@ -8,7 +8,7 @@ Millumin uses OSC messages to receive orders : for TouchOSC layouts, or to creat
 Creating an OSC message is simple, please refer to the [Developer-Kit](http://github.com/anome/millumin-dev-kit) to get examples in many technologies.  
 
 In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.  
-Example : `/millumin/myLayerName/opacity`  `[0.75]` to set the opacity to 75% (of the layer named "myLayerName")
+Example : `/millumin/test/opacity`  `[0.75]` to set the opacity to 75% (of the layer named "test")
 
 ***
 
@@ -37,7 +37,7 @@ You can launch or stop a specific column :
 
 For example :
 - `/millumin/action/launchColumn` `[11]` to launch the 11th column
-- `/millumin/action/launchColumn` `["myColumnName"]` to launch the column named "myColumnName"
+- `/millumin/action/launchColumn` `["test"]` to launch the column named "test"
 
 
 To launch the previous or next column :
