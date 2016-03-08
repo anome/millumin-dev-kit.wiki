@@ -117,7 +117,7 @@ To move mapping corners :
 * `/millumin/selectedLayer/mapping/bottomRight` `[12,21]` 
 * `/millumin/selectedLayer/mapping/bottomLeft` `[12,21]` 
 
-To change an effect parameter :
+To change an effect parameter (the effect is identified by its index) :
 * `/millumin/selectedLayer/effect1/red` `[0.1]` to change 'red' parameter of first effect
 * `/millumin/selectedLayer/effect3/blue` `[0.1]` to change 'blue' parameter of third effect
 
@@ -147,6 +147,7 @@ Media can be targeted directly by their name, or by identifying the layer first 
 * `/millumin/selectedLayer/media/...` to target current media of selected layer
 
 Here are the properties that can be used with movies :
+* `/millumin/Movie.mov/time` `[10]` to move playhead at 10 seconds
 * `/millumin/selectedLayer/media/time` `[10]` to move playhead at 10 seconds
 * `/millumin/selectedLayer/media/normalizedTime` `[0.5]` to move playhead in the middle of the movie
 * `/millumin/selectedLayer/media/speed` `[0.5]` to change speed to 50%
