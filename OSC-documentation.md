@@ -42,7 +42,7 @@ For example :
 
 
 To launch the previous or next column :
-* `/millumin/action/launchPrevColumn`
+* `/millumin/action/launchPreviousColumn`
 * `/millumin/action/launchNextColumn`
 
 To play/pause the timeline that you are editing :
