@@ -15,7 +15,9 @@ Example to set the opacity to 75%, of the layer named "test" :
 ![](http://help.millumin.com/db/02_tutorials_advanced/touchosc/10.png)
 
 This protocol is supported by several application on computers or mobile devices.  
-For example, on TouchOSC or Lemur : see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)
+For example, on TouchOSC : see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)  
+Here is a direct link to [download the templates for TouchOSC](http://help.millumin.com/db/02_tutorials_advanced/touchosc/TouchMillumin_templates.zip)
+
 
 ***
 
