@@ -130,7 +130,7 @@ To change an effect parameter (the effect is identified by its index) :
 * `/millumin/selectedLayer/effect3/blue` `[0.1]` to change 'blue' parameter of third effect
 
 To change the intensity of a light :
-* `/millumin/selectedLight/intensity` `[0.8]` to cupdate intensity at 80%
+* `/millumin/selectedLight/intensity` `[0.8]` to update intensity at 80%
 
 To work relatively (add a number to a value), use the suffix `/+` : 
 * `/millumin/selectedLayer/position/x/+` `[10]` to make a subtle move on X by 10px
