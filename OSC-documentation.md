@@ -191,8 +191,8 @@ Millumin sends OSC messages, so third-party application can catch them.
 Be sure it is activated : open the Device manager (CMD+K), then select the "OSC" tab, and check that feedback is switched on in "Millumin API".
 
 When a column is launched/stopped, Millumin sends :
-* `/millumin/board/columnLaunched` `[index,"name"]` (last argument is absent if column has no name)
-* `/millumin/board/columnStopped` `[index,"name"]` (last argument is absent if the column has no name)
+* `/millumin/board/launchedColumn` `[index,"name"]` (last argument is absent if column has no name)
+* `/millumin/board/stoppedColumn` `[index,"name"]` (last argument is absent if the column has no name)
 
 When a media is started/paused/stopped, Millumin sends :
 * `/millumin/layer:myLayer/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
