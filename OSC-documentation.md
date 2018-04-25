@@ -277,7 +277,6 @@ Addresses :
 * `/millumin/selectedLayer/media/speed`
 * `/millumin/selectedLayer/media/myQuartzInput`
 * `/millumin/selectedLayer/startMedia`
-* `/millumin/selectedLayer/startMedia`
 * `/millumin/selectedLayer/pauseMedia`
 * `/millumin/selectedLayer/startOrPauseMedia`
 * `/millumin/selectedLayer/stopMedia`
