@@ -70,6 +70,10 @@ To enter/exit fullscreen :
 * `/millumin/action/enterFullscreen`
 * `/millumin/action/exitFullscreen`
 
+To display/hide test-card :
+* `/millumin/action/displayTestCard`
+* `/millumin/action/hideTestCard`
+
 To open/save a project :
 * `/millumin/action/openProject` `["/path/to/my/project.millumin"]`
 * `/millumin/action/saveProject`
