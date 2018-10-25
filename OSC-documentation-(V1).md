@@ -1,5 +1,5 @@
 **THIS DOCUMENTATION IS ONLY FOR MILLUMIN V1**  
-(OSC documentation for Millumin V2 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation))
+(OSC documentation for Millumin V2/V3 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation))
 
 ***
 
