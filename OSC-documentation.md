@@ -12,7 +12,6 @@ Example to set the opacity to 75%, of the layer named "test" :
 > `/millumin/test/opacity`  `[0.75]`
 
 <br>
-![](http://help.millumin.com/db/02_tutorials_advanced/touchosc/10.png)
 
 This protocol is supported by several application on computers or mobile devices.  
 For example, on TouchOSC : see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)  
