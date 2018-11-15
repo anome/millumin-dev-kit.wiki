@@ -10,6 +10,7 @@ Creating an OSC message is simple, please refer to the [Developer-Kit](http://gi
 In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.  
 Example to set the opacity to 75%, of the layer named "test" :
 > `/millumin/test/opacity`  `[0.75]`
+Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.
 
 <br>
 
