@@ -12,9 +12,13 @@ Example to set the opacity to 75%, of the layer named "test" :
 > `/test/opacity`  `[0.75]`
 
 Also, if you prefer, you can prefix all your address with `/millumin`
-> so `/millumin/test/opacity`  `[0.75]` works in the same manner
+> `/millumin/test/opacity`  `[0.75]` is the same as `/test/opacity`  `[0.75]`
 
+Lastly, Millumin's OSC API is case insensitive : 
+> `/Test/Opacity`  `[0.75]` is the same as `/test/opacity`  `[0.75]`
 
+\\
+\\
 **Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
 
 <br>
