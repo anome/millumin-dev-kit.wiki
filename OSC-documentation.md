@@ -11,6 +11,10 @@ In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.
 Example to set the opacity to 75%, of the layer named "test" :
 > `/test/opacity`  `[0.75]`
 
+Also, if you prefer, you can prefix all your address with `/millumin`
+> so `/millumin/test/opacity`  `[0.75]` works in the same manner
+
+
 **Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
 
 <br>
