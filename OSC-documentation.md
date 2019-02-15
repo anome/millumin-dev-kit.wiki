@@ -11,15 +11,14 @@ In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.
 Example to set the opacity to 75%, of the layer named "test" :
 > `/test/opacity`  `[0.75]`
 
-Also, if you prefer, you can prefix all your address with `/millumin`
+**Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
+
+If you prefer, you can prefix all your address with `/millumin`
 > `/millumin/test/opacity`  `[0.75]` is the same as `/test/opacity`  `[0.75]`
 
 Lastly, Millumin's OSC API is case insensitive : 
 > `/Test/Opacity`  `[0.75]` is the same as `/test/opacity`  `[0.75]`
 
-\\
-\\
-**Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
 
 <br>
 
