@@ -82,6 +82,10 @@ To display/hide test-card :
 * `/action/displayTestCard`
 * `/action/hideTestCard`
 
+To disable/enable workspace :
+* `/action/disableWorkspace`
+* `/action/enableWorkspace`
+
 To open/save a project :
 * `/action/openProject` `["/path/to/my/project.millumin"]`
 * `/action/saveProject`
