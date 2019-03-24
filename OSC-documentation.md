@@ -269,8 +269,12 @@ Addresses :
 * `/action/selectBoard`
 * `/action/selectLayer`
 * `/action/selectLight`
-* `/action/enterFullscreen`
-* `/action/exitFullscreen`
+* `/action/enterFullscreen` :three:
+* `/action/exitFullscreen` :three:
+* `/action/displayTestCard` :three:
+* `/action/hideTestCard` :three:
+* `/action/disableWorkspace`
+* `/action/enableWorkspace`
 * `/action/openProject`
 * `/action/saveProject`
 * `/action/quit`
