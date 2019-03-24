@@ -1,5 +1,6 @@
 **THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2/V3**  
-(OSC documentation for Millumin V1 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29))
+OSC documentation for Millumin V1 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29)
+This icon :three: means that the message is only availaible in Millumin V3.
 
 ***
 
@@ -78,11 +79,11 @@ To enter/exit fullscreen :
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
 
-To display/hide test-card :
+To display/hide test-card :three: :
 * `/action/displayTestCard`
 * `/action/hideTestCard`
 
-To disable/enable workspace :
+To disable/enable workspace :three: :
 * `/action/disableWorkspace`
 * `/action/enableWorkspace`
 
