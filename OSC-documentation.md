@@ -63,6 +63,9 @@ To launch the previous or next column :
 * `/action/launchPreviousColumn`
 * `/action/launchNextColumn`
 
+To play/pause all media in the dashboard :
+* `/action/pauseAll`
+
 To play/pause the timeline that you are editing :
 * `/action/playTimeline`
 * `/action/pauseTimeline`
@@ -264,6 +267,7 @@ Addresses :
 * `/action/stopColumn`
 * `/action/launchPrevColumn`
 * `/action/launchNextColumn`
+* `/action/pauseAll`
 * `/action/playTimeline`
 * `/action/pauseTimeline`
 * `/action/playOrPauseTimeline`
