@@ -267,7 +267,7 @@ Addresses :
 * `/action/stopColumn`
 * `/action/launchPrevColumn`
 * `/action/launchNextColumn`
-* `/action/pauseAll`
+* `/action/pauseAll` :three:
 * `/action/playTimeline`
 * `/action/pauseTimeline`
 * `/action/playOrPauseTimeline`
