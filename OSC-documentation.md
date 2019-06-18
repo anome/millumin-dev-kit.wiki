@@ -63,7 +63,7 @@ To launch the previous or next column :
 * `/action/launchPreviousColumn`
 * `/action/launchNextColumn`
 
-To play/pause all media in the dashboard :
+To play/pause all media in the dashboard :three: :
 * `/action/pauseAll`
 
 To play/pause the timeline that you are editing :
@@ -79,7 +79,7 @@ To select an element :
 * `/action/selectLayer` `[index or "name"]`
 * `/action/selectLight` `[index or "name"]`
 
-To enter/exit fullscreen :
+To enter/exit fullscreen :three: :
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
 
