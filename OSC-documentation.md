@@ -179,6 +179,7 @@ Media can be targeted directly by their name, or by identifying the layer first 
 Here are the properties that can be used with movies :
 * `/Movie.mov/time` `[10]` to move playhead at 10 seconds
 * `/selectedLayer/media/time` `[10]` to move playhead at 10 seconds
+* `/selectedLayer/media/time` `["01:02:03.400"]` to move playhead at 1 hour, 2 minutes, 3 seconds, 400 milliseconds :three:
 * `/selectedLayer/media/normalizedTime` `[0.5]` to move playhead in the middle of the movie
 * `/selectedLayer/media/speed` `[0.5]` to change speed to 50%
 
