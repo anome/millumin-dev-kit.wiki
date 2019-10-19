@@ -24,6 +24,9 @@ Lastly, Millumin's OSC API is case insensitive :
 
 <br>
 
+If you want to quickly test OSC, simply open a Terminal and type the following command to change the opacity of the selected layer to 50% :
+> `echo -n "/selectedLayer/opacity 0.5" | nc -4u -w1 127.0.0.1 5000`
+
 This protocol is supported by several application on computers or mobile devices.  
 For example, by TouchOSC (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)) or by Lemur (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/lemur_show_control#pagePart)).
 Here is a direct link to [download the templates for TouchOSC](http://help.millumin.com/db/02_tutorials_advanced/touchosc/TouchMillumin_templates.zip)
