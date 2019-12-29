@@ -38,6 +38,7 @@ Here is a direct link to [download the templates for TouchOSC](http://help.millu
 * [Actions](#actions)
 * [Managing Elements](#managing-elements)
 * [Managing Media](#managing-media)
+* [Importing Media](#importing-media)
 * [Feedback](#feedback)
 * [Summary](#summary)
 
@@ -205,6 +206,24 @@ To start/pause/stop a media :
 
 
 
+***
+
+## <a id="importing-media"></a>Importing files
+
+To import a file in dashboard :
+* `/selectedLayer/import` `["path to file"]` to import the file on selected layer :three:
+* `/selectedLayer/import` `["path to file", 7]` to import the file on 7th column :three:
+* `/selectedLayer/import` `["path to folder"]` to import all files located in the folder :three:
+* `/selectedLayer/import` `[""]` to clean all media :three:
+* `/selectedLayer/import` `["", 7]` to clean the media on 7th column :three:
+
+
+
+
+
+
+
+
 
 
 
@@ -312,6 +331,7 @@ Addresses :
 * `/selectedLayer/pauseMedia`
 * `/selectedLayer/startOrPauseMedia`
 * `/selectedLayer/stopMedia`
+* `/selectedLayer/import` :three:
 * `/board/columnLaunched`
 * `/board/columnStopped`
 * `/selectedLayer/mediaStarted`
