@@ -38,7 +38,7 @@ Here is a direct link to [download the templates for TouchOSC](http://help.millu
 * [Actions](#actions)
 * [Managing Elements](#managing-elements)
 * [Managing Media](#managing-media)
-* [Importing Media](#importing-media)
+* [Importing Files](#importing-files)
 * [Feedback](#feedback)
 * [Summary](#summary)
 
@@ -208,7 +208,7 @@ To start/pause/stop a media :
 
 ***
 
-## <a id="importing-media"></a>Importing files
+## <a id="importing-files"></a>Importing files
 
 To import a file in dashboard :
 * `/selectedLayer/import` `["path to file"]` to import the file on selected layer :three:
