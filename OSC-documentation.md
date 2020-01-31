@@ -85,8 +85,8 @@ To select an element :
 * `/action/selectLight` `[index or "name"]`
 
 To move the brush-tool (normalized coordinates) :three: :
-* `/action/brush` `[0.5,0.5,0.7]` to move the brush on the middle of the layer with a pressure of 0.7
-* `/action/brush` `[0.1,0.1]` to move the brush with a maximum pressure (1)
+* `/action/brush` `[0.5,0.5]` to move the brush in the middle with a maximum pressure (1)
+* `/action/brush` `[0.1,0.1,0.7]` to move the brush with a pressure of 0.7
 
 To enter/exit fullscreen :three: :
 * `/action/enterFullscreen`
