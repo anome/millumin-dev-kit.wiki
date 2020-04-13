@@ -1,9 +1,11 @@
-**THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2/V3**  
+<br/><br/>
+
+## 📦 &nbsp; THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2/V3
 OSC documentation for Millumin V1 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29).
 
 This icon :three: means that the message is only availaible in Millumin V3.
 
-***
+<br/><br/>
 
 OSC is a communication protocol that works over the network. It is easy-to-read and very versatile.  
 Millumin uses OSC messages to receive orders : for TouchOSC layouts, or to create an application that collaborates with Millumin. It also sends messages (see [feedback](#feedback) section).
@@ -13,28 +15,37 @@ In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.
 Example to set the opacity to 75%, of the layer named "test" :
 > `/test/opacity`  `[0.75]`
 
-**Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
+🔥 **Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
 
-If you prefer, you can prefix all your address with `/millumin`
+<br/><br/>
+
+To control Millumin, it is up to you to use `/millumin` prefix :
 > `/millumin/test/opacity`  `[0.75]` is the same as `/test/opacity`  `[0.75]`
+
+🔥 **However, feedback messages will always have the `/millumin` prefix.**
+
+<br/><br/>
 
 Lastly, Millumin's OSC API is case insensitive : 
 > `/Test/Opacity`  `[0.75]` is the same as `/test/opacity`  `[0.75]`
 
 
-<br>
+<br/><br/>
 
 If you want to quickly test OSC, simply open a Terminal and type the following command to change the opacity of the selected layer to 50% :
 > `echo -n "/selectedLayer/opacity 0.5" | nc -4u -w1 127.0.0.1 5000`
 
 This protocol is supported by several application on computers or mobile devices.  
-For example, by TouchOSC (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)) or by Lemur (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/lemur_show_control#pagePart)).
+For example, by TouchOSC (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)) or by Lemur (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/lemur_show_control#pagePart)).  
 Here is a direct link to [download the templates for TouchOSC](http://help.millumin.com/db/02_tutorials_advanced/touchosc/TouchMillumin_templates.zip)
 
 
-***
 
-## Content
+<br/><hr/><br/>
+
+
+
+## 📚 &nbsp; Content
 * [Actions](#actions)
 * [Managing Elements](#managing-elements)
 * [Managing Media](#managing-media)
@@ -44,14 +55,11 @@ Here is a direct link to [download the templates for TouchOSC](http://help.millu
 
 
 
+<br/><hr/><br/>
 
 
 
-
-
-***
-
-## <a id="actions"></a>Actions
+## <a id="actions">📘 &nbsp; Actions</a>
 
 You can launch or stop a specific column :
 * `/action/launchOrStopColumn` `[index or "name"]`
@@ -117,14 +125,14 @@ To send a 'ping', so Millumin returns multiple OSC messages, that describe the s
 
 
 
+<br/><hr/><br/>
 
 
 
 
 
 
-***
-## <a id="managing-elements"></a>Managing Elements
+## <a id="managing-elements">📘 &nbsp; Managing Elements</a>
 
 To manage an element (layer, light, ...), your OSC address must identify it.
 You have different alternative, depending on how you manage your elements :
@@ -174,12 +182,14 @@ To select a layer through a property-mecanism :
 
 
 
+<br/><hr/><br/>
 
 
 
-***
 
-## <a id="managing-media"></a>Managing media
+
+
+## <a id="managing-media">📘 &nbsp; Managing media</a>
 
 Media can be targeted directly by their name, or by identifying the layer first :
 * `/Movie.mov/...` to target the media named "Movie.mov"
@@ -210,9 +220,16 @@ To start/pause/stop a media :
 
 
 
-***
+<br/><hr/><br/>
 
-## <a id="importing-files"></a>Importing files
+
+
+
+
+
+
+
+## <a id="importing-files">📘 &nbsp; Importing files</a>
 
 To import a file in dashboard :
 * `/selectedLayer/import` `["path to file"]` to import the file on selected layer :three:
@@ -228,13 +245,16 @@ To import a file in dashboard :
 
 
 
+<br/><hr/><br/>
 
 
 
 
-***
 
-## <a id="feedback"></a>Feedback
+
+
+
+## <a id="feedback">📘 &nbsp; Feedback</a>
 
 Millumin sends OSC messages, so third-party application can catch them.
 Be sure it is activated : open the Device manager (CMD+K), then select the "OSC" tab, and check that feedback is switched on in "Millumin API".
@@ -267,8 +287,6 @@ When selection is changed, Millumin sends :
 * `/light:myLightName/selected` to notify that light named "myLightName" was selected
 * `/index:99/selected` to notify that element at index 99 was selected
 
-***
-
 Via the suffix `/?`, you can ask Millumin to send you feeback about a specific property :
 * `/myElementName/opacity/?` to ask about opacity for the element named "myElementName"
 * `/layer:myLayerName/position/?` to ask about position for the layer named "myLayerName"
@@ -283,11 +301,17 @@ Via the suffix `/?`, you can ask Millumin to send you feeback about a specific p
 
 
 
+<br/><hr/><br/>
 
 
-***
 
-## <a id="summary"></a>Summary
+
+
+
+
+
+
+## <a id="summary">📘 &nbsp; Summary</a>
 
 Addresses :
 * `/action/launchOrStopColumn`
@@ -343,13 +367,22 @@ Addresses :
 * `/selectedLayer/mediaPaused`
 * `/selectedLayer/mediaStopped`
   
-***
+<br/>
 
 Suffixes :
 * `/+`
 * `/?`
 
-***
+
+
+
+
+
+
+<!--<br/><hr/><br/>
+
+
+
 
 Discontinued addresses ([available in Millumin V1](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29)) :
 * `/millumin/layer/...`
@@ -373,3 +406,11 @@ Discontinued addresses ([available in Millumin V1](http://github.com/anome/millu
 * `/millumin/action/selectLayerWithName`
 * `/millumin/action/fadeToBlack`
 * `/millumin/composition/cue`
+
+
+-->
+
+
+
+
+<br/><br/><br/><br/>
