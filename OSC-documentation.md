@@ -145,9 +145,9 @@ You have different alternative, depending on how you manage your elements :
 
 _OSC messages are case insensitive ("selectedLayer" is the same as "selectedlayer")_
 
-***
+<br/>
 
-Here are the properties that can be used for layers :
+Here are some properties that can be used for layers :
 * `/selectedLayer/opacity` `[0.75]` to update opacity at 75%
 * `/selectedLayer/position/xy` `[12,21]` to move at \[12,21\] (short form is `/selectedLayer/xy`)
 * `/selectedLayer/position/x` `[12]` to move on X at 12px (short form is `/selectedLayer/x`)
@@ -257,37 +257,38 @@ To import a file in dashboard :
 ## <a id="feedback">📘 &nbsp; Feedback</a>
 
 Millumin sends OSC messages, so third-party application can catch them.
-Be sure it is activated : open the Device manager (CMD+K), then select the "OSC" tab, and check that feedback is switched on in "Millumin API".
+Be sure 'feedback' is activated in Millumin : open the Device manager (CMD+K), then select the "OSC" tab, and check "API feedback".   
+🔥 **Please keep in mind that all 'feedback' messages are prefixed with `/millumin`**
 
 When a column is launched/stopped, Millumin sends :
-* `/board/launchedColumn` `[index,"name"]` (last argument is absent if column has no name)
-* `/board/stoppedColumn` `[index,"name"]` (last argument is absent if the column has no name)
+* `/millumin/board/launchedColumn` `[index,"name"]` (last argument is absent if column has no name)
+* `/millumin/board/stoppedColumn` `[index,"name"]` (last argument is absent if the column has no name)
 
 When a media is started/paused/stopped, Millumin sends :
-* `/layer:myLayer/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
-* `/index:99/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
-* `/layer:myLayer/mediaPaused` `[index,"name"]`
-* `/index:99/mediaPaused` `[index,"name"]`
-* `/layer:myLayer/mediaStopped` `[index,"name"]`
-* `/index:99/mediaStopped` `[index,"name"]`
+* `/millumin/layer:myLayer/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
+* `/millumin/index:99/mediaStarted` `[index,"name",duration]` (last argument is absent if media has no duration)
+* `/millumin/layer:myLayer/mediaPaused` `[index,"name"]`
+* `/millumin/index:99/mediaPaused` `[index,"name"]`
+* `/millumin/layer:myLayer/mediaStopped` `[index,"name"]`
+* `/millumin/index:99/mediaStopped` `[index,"name"]`
 
-Following properties are tracked : opacity, xy, rotation, scale, mapping/topLeft, mapping/topRight, mapping/bottomRight, mapping/bottomLeft, intensity
+Following properties are tracked : opacity, xy, rotation, scale, mapping/topLeft, mapping/topRight, mapping/bottomRight, mapping/bottomLeft, intensity, ...
 So when a property is updated, Millumin sends :
-* `/layer:myLayerName/opacity` `[0.8]` to notify that opacity was updated to 80%
-* /index:99/... [value]
-* `/light:myLightName/intensity` `[0.5]` to notify that intensity was updated to 50%
+* `/millumin/layer:myLayerName/opacity` `[0.8]` to notify that opacity was updated to 80%
+* `/millumin/index:99/...` `[value]`
+* `/millumin/light:myLightName/intensity` `[0.5]` to notify that intensity was updated to 50%
 
 Specifically for media :
-* `/selectedLayer/media/time` `[value,duration]`
-* `/selectedLayer/media/normalizedTime `[value]`
-* `/selectedLayer/media/speed `[value]`
+* `/millumin/selectedLayer/media/time` `[value,duration]`
+* `/millumin/selectedLayer/media/normalizedTime `[value]`
+* `/millumin/selectedLayer/media/speed `[value]`
 
 When selection is changed, Millumin sends :
-* `/layer:myLayerName/selected` to notify that layer named "myLayerName" was selected
-* `/light:myLightName/selected` to notify that light named "myLightName" was selected
-* `/index:99/selected` to notify that element at index 99 was selected
+* `/millumin/layer:myLayerName/selected` to notify that layer named "myLayerName" was selected
+* `/millumin/light:myLightName/selected` to notify that light named "myLightName" was selected
+* `/millumin/index:99/selected` to notify that element at index 99 was selected
 
-Via the suffix `/?`, you can ask Millumin to send you feeback about a specific property :
+Via the suffix `/?`, you can ask Millumin to send feedback about a specific property :
 * `/myElementName/opacity/?` to ask about opacity for the element named "myElementName"
 * `/layer:myLayerName/position/?` to ask about position for the layer named "myLayerName"
 * `/light:myLightName/intensity/?` to ask about rotation for the light named "myLightName"
@@ -361,11 +362,11 @@ Addresses :
 * `/selectedLayer/startOrPauseMedia`
 * `/selectedLayer/stopMedia`
 * `/selectedLayer/import` :three:
-* `/board/columnLaunched`
-* `/board/columnStopped`
-* `/selectedLayer/mediaStarted`
-* `/selectedLayer/mediaPaused`
-* `/selectedLayer/mediaStopped`
+* `/millumin/board/columnLaunched`
+* `/millumin/board/columnStopped`
+* `/millumin/selectedLayer/mediaStarted`
+* `/millumin/selectedLayer/mediaPaused`
+* `/millumin/selectedLayer/mediaStopped`
   
 <br/>
 
