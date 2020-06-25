@@ -168,7 +168,8 @@ To change an effect parameter (the effect is identified by its index) :
 * `/selectedLayer/effect3/blue` `[0.1]` to change 'blue' parameter of third effect
 
 To change the intensity of a light :
-* `/selectedLight/intensity` `[0.8]` to update intensity at 80%
+* `/selectedLight/intensity` `[127]` to update intensity at 50%
+* `/light:1/intensity` `[255]` to update intensity at 100% of light called "1"
 
 To work relatively (add a number to a value), use the suffix `/+` or `/-` : 
 * `/selectedLayer/position/x/+` `[10]` to make a subtle move on X by 10px
