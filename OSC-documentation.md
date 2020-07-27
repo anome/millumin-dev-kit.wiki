@@ -9,7 +9,14 @@ This icon :three: means that the message is only availaible in Millumin V3.
 
 OSC is a communication protocol that works over the network. It is easy-to-read and very versatile.  
 Millumin uses OSC messages to receive orders : for TouchOSC layouts, or to create an application that collaborates with Millumin. It also sends messages (see [feedback](#feedback) section).
-Creating an OSC message is simple, please refer to the [Developer-Kit](http://github.com/anome/millumin-dev-kit) to get examples in many technologies.  
+
+This protocol is supported by several application on computers or mobile devices.  
+For example, by TouchOSC (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)) or by Lemur (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/lemur_show_control#pagePart)).  
+Here is a direct link to [download the templates for TouchOSC](http://help.millumin.com/db/02_tutorials_advanced/touchosc/TouchMillumin_templates.zip)
+
+<br/><br/>
+
+Creating an OSC message is simple, please refer to the [Developer-Kit](http://github.com/anome/millumin-dev-kit) to get examples in many technologies.
 
 In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.  
 Example to set the opacity to 75%, of the layer named "test" :
@@ -36,12 +43,6 @@ If you want to quickly test OSC, simply open a Terminal and type the following c
 > `echo -n "/selectedLayer/opacity 0.5" | nc -4u -w1 127.0.0.1 5000`
 
 Please note that such a command in the Terminal will not send OSC, but a "string" that Millumin will interpreat as OSC. 
-
-<br/><br/>
-
-The OSC protocol is supported by several application on computers or mobile devices.  
-For example, by TouchOSC (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/touchosc#pagePart)) or by Lemur (see [this tutorial](http://help.millumin.com/?page=02_tutorials_advanced/lemur_show_control#pagePart)).  
-Here is a direct link to [download the templates for TouchOSC](http://help.millumin.com/db/02_tutorials_advanced/touchosc/TouchMillumin_templates.zip)
 
 
 
