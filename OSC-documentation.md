@@ -22,6 +22,8 @@ In brief, an OSC message has 2 parts : the `/address` and the `[arguments]`.
 Example to set the opacity to 75%, of the layer named "test" :
 > `/test/opacity`  `[0.75]`
 
+Note - QLAB does not need the /millumin prefix as it is set via the Network in Settings. Also you will have issues running column named cues with [ and ]. You will still need " either side of the argument.
+
 🔥 **Keep in mind that in most OSC softwares or libraries, address and arguments are defined separately.**
 
 <br/><br/>
