@@ -97,11 +97,6 @@ To select an element :
 * `/action/selectLayer` `[index or "name"]`
 * `/action/selectLight` `[index or "name"]`
 
-To change the masters :
-* `/action/masterVideo` `[0.5]`
-* `/action/masterAudio` `[0.7]`
-* `/action/masterDMX` `[0.9]`
-
 To move the brush-tool (normalized coordinates) :
 * `/action/brush` `[0.5,0.5]` to move the brush in the middle with a maximum pressure (1)
 * `/action/brush` `[0.1,0.1,0.7]` to move the brush with a pressure of 0.7
@@ -340,10 +335,7 @@ Addresses :
 * `/action/selectBoard`
 * `/action/selectLayer`
 * `/action/selectLight`
-* `/action/masterVideo`
-* `/action/masterAudio`
-* `/action/masterDMX`
-* `/action/brush` :three:
+* `/action/brush`
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
 * `/action/displayTestCard`
