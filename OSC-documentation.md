@@ -343,7 +343,7 @@ Addresses :
 * `/action/masterVideo`
 * `/action/masterAudio`
 * `/action/masterDMX`
-* `/action/brush` :three:
+* `/action/brush`
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
 * `/action/displayTestCard`
