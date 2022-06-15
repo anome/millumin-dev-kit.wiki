@@ -97,7 +97,7 @@ To select an element :
 * `/action/selectLayer` `[index or "name"]`
 * `/action/selectLight` `[index or "name"]`
 
-To change the masters :four: :
+To change the masters :
 * `/action/masterVideo` `[0.5]`
 * `/action/masterAudio` `[0.7]`
 * `/action/masterDMX` `[0.9]`
@@ -340,9 +340,9 @@ Addresses :
 * `/action/selectBoard`
 * `/action/selectLayer`
 * `/action/selectLight`
-* `/action/masterVideo` :four:
-* `/action/masterAudio` :four:
-* `/action/masterDMX` :four:
+* `/action/masterVideo`
+* `/action/masterAudio`
+* `/action/masterDMX`
 * `/action/brush` :three:
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
