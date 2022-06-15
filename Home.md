@@ -1,7 +1,7 @@
 <br/>
 
 ### 📘 Documentations
-[OSC documentation for Millumin](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V3%29)
+[OSC documentation for Millumin](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation)
 
 [General help](http://help.millumin.com)
 
