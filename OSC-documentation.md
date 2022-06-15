@@ -1,10 +1,9 @@
 <br/><br/>
 
-## 📦 &nbsp; THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2/V3/V4
+## 📦 &nbsp; THIS DOCUMENTATION IS ONLY FOR MILLUMIN V4
+OSC documentation for Millumin V3 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V3%29).
+OSC documentation for Millumin V2 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V2%29).
 OSC documentation for Millumin V1 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29).
-
-This icon :three: means that the message is only availaible in Millumin V3 or V4.<br/>
-This icon :four: means that the message is only availaible in Millumin V4.
 
 <br/><br/>
 
@@ -81,7 +80,7 @@ To launch the previous or next column :
 * `/action/launchPreviousColumn`
 * `/action/launchNextColumn`
 
-To play/pause all media in the dashboard :three: :
+To play/pause all media in the dashboard :
 * `/action/pauseAll`
 * `/action/playAll`
 
@@ -103,19 +102,19 @@ To change the masters :four: :
 * `/action/masterAudio` `[0.7]`
 * `/action/masterDMX` `[0.9]`
 
-To move the brush-tool (normalized coordinates) :three: :
+To move the brush-tool (normalized coordinates) :
 * `/action/brush` `[0.5,0.5]` to move the brush in the middle with a maximum pressure (1)
 * `/action/brush` `[0.1,0.1,0.7]` to move the brush with a pressure of 0.7
 
-To enter/exit fullscreen :three: :
+To enter/exit fullscreen :
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
 
-To display/hide test-card :three: :
+To display/hide test-card :
 * `/action/displayTestCard`
 * `/action/hideTestCard`
 
-To disable/enable workspace :three: :
+To disable/enable workspace :
 * `/action/disableWorkspace`
 * `/action/enableWorkspace`
 
@@ -210,7 +209,7 @@ Media can be targeted directly by their name, or by identifying the layer first 
 Here are the properties that can be used with movies :
 * `/Movie.mov/time` `[10]` to move playhead at 10 seconds
 * `/selectedLayer/media/time` `[10]` to move playhead at 10 seconds
-* `/selectedLayer/media/time` `["01:02:03.400"]` to move playhead at 1 hour, 2 minutes, 3 seconds, 400 milliseconds :three:
+* `/selectedLayer/media/time` `["01:02:03.400"]` to move playhead at 1 hour, 2 minutes, 3 seconds, 400 milliseconds
 * `/selectedLayer/media/normalizedTime` `[0.5]` to move playhead in the middle of the movie
 * `/selectedLayer/media/speed` `[0.5]` to change speed to 50%
 
@@ -244,11 +243,11 @@ To start/pause/stop a media :
 ## <a id="importing-files">📘 &nbsp; Importing files</a>
 
 To import a file in dashboard :
-* `/selectedLayer/import` `["path to file"]` to import the file on selected layer :three:
-* `/selectedLayer/import` `["path to file", 7]` to import the file on 7th column :three:
-* `/selectedLayer/import` `["path to folder"]` to import all files located in the folder :three:
-* `/selectedLayer/import` `[""]` to clean all media :three:
-* `/selectedLayer/import` `["", 7]` to clean the media on 7th column :three:
+* `/selectedLayer/import` `["path to file"]` to import the file on selected layer
+* `/selectedLayer/import` `["path to file", 7]` to import the file on 7th column
+* `/selectedLayer/import` `["path to folder"]` to import all files located in the folder
+* `/selectedLayer/import` `[""]` to clean all media
+* `/selectedLayer/import` `["", 7]` to clean the media on 7th column
 
 
 
@@ -332,8 +331,8 @@ Addresses :
 * `/action/stopColumn`
 * `/action/launchPrevColumn`
 * `/action/launchNextColumn`
-* `/action/pauseAll` :three:
-* `/action/playAll` :three:
+* `/action/pauseAll`
+* `/action/playAll`
 * `/action/playTimeline`
 * `/action/pauseTimeline`
 * `/action/playOrPauseTimeline`
@@ -345,10 +344,10 @@ Addresses :
 * `/action/masterAudio` :four:
 * `/action/masterDMX` :four:
 * `/action/brush` :three:
-* `/action/enterFullscreen` :three:
-* `/action/exitFullscreen` :three:
-* `/action/displayTestCard` :three:
-* `/action/hideTestCard` :three:
+* `/action/enterFullscreen`
+* `/action/exitFullscreen`
+* `/action/displayTestCard`
+* `/action/hideTestCard`
 * `/action/disableWorkspace`
 * `/action/enableWorkspace`
 * `/action/openProject`
@@ -376,7 +375,7 @@ Addresses :
 * `/selectedLayer/pauseMedia`
 * `/selectedLayer/startOrPauseMedia`
 * `/selectedLayer/stopMedia`
-* `/selectedLayer/import` :three:
+* `/selectedLayer/import`
 * `/millumin/board/columnLaunched`
 * `/millumin/board/columnStopped`
 * `/millumin/selectedLayer/mediaStarted`
@@ -388,6 +387,9 @@ Addresses :
 Suffixes :
 * `/+`
 * `/?`
+
+
+
 
 
 
