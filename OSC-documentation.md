@@ -1,6 +1,6 @@
 <br/><br/>
 
-## 📦 &nbsp; THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2/V3
+## 📦 &nbsp; THIS DOCUMENTATION IS ONLY FOR MILLUMIN V2/V3/V4
 OSC documentation for Millumin V1 is available [here](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V1%29).
 
 This icon :three: means that the message is only availaible in Millumin V3.<br/>
