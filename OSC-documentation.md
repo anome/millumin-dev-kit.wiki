@@ -100,9 +100,9 @@ To select an element :
 * `/action/selectLight` `[index or "name"]`
 
 To change the masters :
-* `/action/masterVideo` `[0.5]`
-* `/action/masterAudio` `[0.7]`
-* `/action/masterDMX` `[0.9]`
+* `/masterVideo` `[0.5]`
+* `/masterAudio` `[0.7]`
+* `/masterDMX` `[0.9]`
 
 To move the brush-tool (normalized coordinates) :
 * `/action/brush` `[0.5,0.5]` to move the brush in the middle with a maximum pressure (1)
