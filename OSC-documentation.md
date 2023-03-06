@@ -220,9 +220,6 @@ To update a text media :
 To update Quartz patch inputs :
 * `/selectedLayer/media/myQuartzInput` `[0.5]` to update Quartz input named "myQuartzInput" to 0.5
 
-To update Quartz patch inputs :
-* `/selectedLayer/media/myQuartzInput` `[0.5]` to update Quartz input named "myQuartzInput" to 0.5
-
 To start/pause/stop a media :
 * `/selectedLayer/startMedia` to restart current media
 * `/selectedLayer/startMedia` `[7]` to start media at 7th column
