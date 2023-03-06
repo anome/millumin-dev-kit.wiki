@@ -330,7 +330,7 @@ Addresses :
 * `/action/launchOrStopColumn`
 * `/action/launchColumn`
 * `/action/stopColumn`
-* `/action/launchPrevColumn`
+* `/action/launchPreviousColumn`
 * `/action/launchNextColumn`
 * `/action/pauseAll`
 * `/action/playAll`
