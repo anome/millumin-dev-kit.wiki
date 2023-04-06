@@ -344,9 +344,9 @@ Addresses :
 * `/action/selectBoard`
 * `/action/selectLayer`
 * `/action/selectLight`
-* `/action/masterVideo`
-* `/action/masterAudio`
-* `/action/masterDMX`
+* `/masterVideo`
+* `/masterAudio`
+* `/masterDMX`
 * `/action/brush`
 * `/action/enterFullscreen`
 * `/action/exitFullscreen`
