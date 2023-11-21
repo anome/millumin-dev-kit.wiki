@@ -82,13 +82,18 @@ To launch the previous or next column :
 * `/action/launchNextColumn`
 
 To play/pause all media in the dashboard :
-* `/action/pauseAll`
-* `/action/playAll`
+* `/action/pause`
+* `/action/play`
+* `/action/playOrPause`
+* `/action/goToTime` `[10]` to play all media at 10 seconds
+* `/action/goToTime` `[-10]` to play all media at 10 seconds before the end
 
 To play/pause the timeline that you are editing :
-* `/action/playTimeline`
-* `/action/pauseTimeline`
-* `/action/playOrPauseTimeline`
+* `/action/play`
+* `/action/pause`
+* `/action/playOrPause`
+* `/action/goToTime` `[10]` to play the timeline at 10 seconds
+* `/action/goToTime` `[-10]` to play the timeline at 10 seconds before the end
 * `/action/goToTimelineSegment` `["name"]`
 
 To select a board :
@@ -335,11 +340,10 @@ Addresses :
 * `/action/stopColumn`
 * `/action/launchPreviousColumn`
 * `/action/launchNextColumn`
-* `/action/pauseAll`
-* `/action/playAll`
-* `/action/playTimeline`
-* `/action/pauseTimeline`
-* `/action/playOrPauseTimeline`
+* `/action/pause`
+* `/action/play`
+* `/action/playOrPause`
+* `/action/goToTime`
 * `/action/goToTimelineSegment`
 * `/action/selectBoard`
 * `/action/selectLayer`
