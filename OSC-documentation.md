@@ -220,7 +220,7 @@ Here are the properties that can be used with movies :
 * `/selectedLayer/media/speed` `[0.5]` to change speed to 50%
 
 To update a text media :
-* `/selectedLayer/media/fullText` `my new blabla` to set the text to "my new blabla"
+* `/selectedLayer/media/text` `my new blabla` to set the text to "my new blabla"
 
 To update Quartz patch inputs :
 * `/selectedLayer/media/myQuartzInput` `[0.5]` to update Quartz input named "myQuartzInput" to 0.5
@@ -378,7 +378,7 @@ Addresses :
 * `/selectedLayer/media/time`
 * `/selectedLayer/media/normalizedTime`
 * `/selectedLayer/media/speed`
-* `/selectedLayer/media/fullText`
+* `/selectedLayer/media/text`
 * `/selectedLayer/media/myQuartzInput`
 * `/selectedLayer/startMedia`
 * `/selectedLayer/pauseMedia`
