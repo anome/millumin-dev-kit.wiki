@@ -8,6 +8,8 @@
 <br/><hr/><br/>
 
 ### 📦 Archives
+[OSC documentation for Millumin V4](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V4%29)
+
 [OSC documentation for Millumin V3](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V3%29)
 
 [OSC documentation for Millumin V2](http://github.com/anome/millumin-dev-kit/wiki/OSC-documentation-%28V2%29)
