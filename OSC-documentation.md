@@ -256,6 +256,7 @@ To start/pause/stop a media :
 To import a file in dashboard :
 * `/selectedLayer/import` `["path to file"]` to import the file on selected layer
 * `/selectedLayer/import` `["path to file", 7]` to import the file on 7th column
+* `/selectedLayer/importAndStart` `["path to file", 7]` to import then start the file on 7th column
 * `/selectedLayer/import` `["path to folder"]` to import all files located in the folder
 * `/selectedLayer/import` `[""]` to clean all media
 * `/selectedLayer/import` `["", 7]` to clean the media on 7th column
@@ -387,6 +388,7 @@ Addresses :
 * `/selectedLayer/startOrPauseMedia`
 * `/selectedLayer/stopMedia`
 * `/selectedLayer/import`
+* `/selectedLayer/importAndStart`
 * `/millumin/board/columnLaunched`
 * `/millumin/board/columnStopped`
 * `/millumin/selectedLayer/mediaStarted`
