@@ -55,11 +55,11 @@ Please note that such a command in the Terminal will not send OSC, but a "string
 
 ## 📚 &nbsp; Content
 * [Actions](#actions)
-* [Managing Elements](#managing-elements)
-* [Managing Media](#managing-media)
-* [Importing Files](#importing-files)
-* [Feedback](#feedback)
-* [Summary](#summary)
+* [Managing Elements](#--managing-elements)
+* [Managing Media](#--managing-media)
+* [Importing Files](#--importing-files)
+* [Feedback](#--feedback)
+* [Summary](#--summary)
 
 
 
