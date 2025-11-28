@@ -89,6 +89,7 @@ To play/pause all media in the dashboard :
 * `/action/playOrPause`
 * `/action/goToTime` `[10]` to play all media at 10 seconds
 * `/action/goToTime` `[-10]` to play all media at 10 seconds before the end
+* `/action/goToTime` `["01:02:03.456"]` to play all media at 1 hour, 2 minutes, 3 seconds and 456 milliseconds
 
 To play/pause the timeline that you are editing :
 * `/action/play`
@@ -96,6 +97,7 @@ To play/pause the timeline that you are editing :
 * `/action/playOrPause`
 * `/action/goToTime` `[10]` to play the timeline at 10 seconds
 * `/action/goToTime` `[-10]` to play the timeline at 10 seconds before the end
+* `/action/goToTime` `["01:02:03.456"]` to play the timeline at 1 hour, 2 minutes, 3 seconds and 456 milliseconds
 * `/action/goToTimelineSegment` `["name"]`
 
 To select a board :
