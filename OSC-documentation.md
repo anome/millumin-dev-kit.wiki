@@ -233,6 +233,7 @@ To start/pause/stop a media :
 * `/selectedLayer/startMedia` to restart current media
 * `/selectedLayer/startMedia` `[7]` to start media at 7th column
 * `/selectedLayer/startMedia` `["Movie.mov"]` to start media named "Movie.mov"
+* `/selectedLayer/startMedia` `["Beginning"]` to start media on column named "Beginning"
 * `/selectedLayer/pauseMedia` to pause current media
 * `/selectedLayer/startOrPauseMedia` to start/pause current media
 * `/selectedLayer/stopMedia` to stop current media
