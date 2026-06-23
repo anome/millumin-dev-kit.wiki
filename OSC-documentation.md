@@ -322,6 +322,10 @@ Via the suffix `/?`, you can ask Millumin to send feedback about a specific prop
 * `/selectedLayer/mapping/topLeft/?` to ask about top-left corner for the selected layer
 * `/selectedLight/intensity/?` to ask about intensity for the selected light
 
+Lastly, Millumin also sends feedback with the `/millumin/info` address, containing the original message as OSC arguments.<br/>For example :
+* `/millumin/info`  `["layer:MyLayer/opacity",0.75]`
+* `/millumin/info`  `["layer:MyLayer/selected",1]`
+
 
 
 
